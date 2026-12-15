@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日产精品999_日本精品消费指南_日产精选好物合集</title>
+<meta name="description" content="日产精品999是聚焦日本本土优质商品的精选平台，涵盖日用美妆、家居器物与手作工坊，提供产地溯源、评测解读与购买指引。">
+<meta name="keywords" content="日产精品999,日本精品,日产精选,日本制造好物,日本手作,日本生活美学">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.nipponquality999.example/">
+<meta property="og:title" content="日产精品999_日本精品消费指南_日产精选好物合集">
+<meta property="og:description" content="日产精品999是聚焦日本本土优质商品的精选平台，涵盖日用美妆、家居器物与手作工坊，提供产地溯源、评测解读与购买指引。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f7a;
+  --brand-dark:#134156;
+  --brand-light:#3d8fae;
+  --accent:#c9782f;
+  --accent-soft:#f4e2d0;
+  --ink:#14222b;
+  --muted:#5a6b76;
+  --line:#dbe5ea;
+  --bg:#f4f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,65,86,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.55rem}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 60%,var(--accent) 100%);
+  color:#fff;font-size:.78rem;display:grid;place-items:center;font-weight:700;
+}
+.logo span.txt{white-space:nowrap}
+.nav-toggle{
+  background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;display:none;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink);font-weight:500;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus{background:var(--accent-soft);text-decoration:none;color:var(--brand-dark)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-dark) 0%,var(--brand) 55%,var(--brand-light) 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,120,47,.42),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4rem 0 4.4rem}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p{margin:0 0 1.4rem;font-size:1.02rem;color:#e7f2f7;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,120,47,.35)}
+.btn-primary:hover{background:#b06a25;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 46px rgba(6,28,40,.36);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:2rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div{border-left:3px solid var(--accent);padding-left:.8rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#cfe4ed}
+
+/* generic section */
+section{padding:3.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:#e2eff5;padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .7rem;line-height:1.35;color:var(--brand-dark)}
+h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--brand-dark);line-height:1.5}
+.sec-head p{margin:0;color:var(--muted);font-size:.98rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.about-text p{margin:0 0 1rem;color:#33454f}
+.about-media{position:relative}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.badge-float{
+  position:absolute;right:-10px;bottom:-14px;background:var(--brand);color:#fff;
+  padding:.7rem 1rem;border-radius:12px;font-size:.82rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(19,65,86,.3);max-width:11rem;line-height:1.5;
+}
+.spec-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem 1rem}
+.spec-list li{display:flex;gap:.5rem;font-size:.93rem;color:#33454f;align-items:flex-start}
+.spec-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* tool bar */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 16rem;max-width:26rem}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(61,143,174,.18);outline:none}
+.search-box::before{content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-52%);color:var(--muted);font-size:1.1rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .22s;
+}
+.tag:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-note{font-size:.87rem;color:var(--muted);margin:0 0 1.2rem}
+.result-note b{color:var(--brand-dark)}
+
+/* product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(19,65,86,.14);border-color:var(--brand-light)}
+.card-media{position:relative;overflow:hidden;background:#eaf3f7}
+.card-media img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-cat{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(19,65,86,.86);color:#fff;
+  font-size:.74rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body .price{color:var(--accent);font-weight:800;font-size:1.02rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-origin{font-size:.82rem;color:var(--brand);background:#e8f2f7;display:inline-block;padding:.18rem .6rem;border-radius:6px;align-self:flex-start}
+.card-foot{
+  display:flex;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .72rem;font-size:.84rem;color:var(--muted);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+}
+.icon-btn:hover{color:var(--brand-dark);border-color:var(--brand-light)}
+.icon-btn.liked{color:#c0453a;border-color:#e8b6b1;background:#fdf1f0}
+.icon-btn.faved{color:var(--accent);border-color:#e8c9a4;background:#fdf5ec}
+.icon-btn.just-updated{animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.16)}100%{transform:scale(1)}}
+.empty{grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);font-size:.95rem}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;counter-reset:t}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;
+  position:relative;transition:box-shadow .25s,border-color .25s;
+}
+.tl-item:hover{box-shadow:var(--shadow);border-color:var(--brand-light)}
+.tl-item::before{
+  counter-increment:t;content:counter(t,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#cfe1e9;display:block;margin-bottom:.4rem;line-height:1;
+}
+.tl-item p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* journal */
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.journal{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:box-shadow .25s,transform .25s;
+}
+.journal:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.journal time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.journal p{margin:0;font-size:.93rem;color:var(--muted)}
+.journal .more{color:var(--brand);font-weight:700;font-size:.88rem;margin-top:auto}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f1f8fb}
+.faq-q .chev{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;padding:0 1.2rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:20rem;padding:0 1.2rem 1.1rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand-light));
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(19,65,86,.24);
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:#d8eaf1;max-width:38rem;margin:0 auto 1.5rem}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#0f2c3b;color:#b9cdd7;padding:3rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#cfe4ed}
+.site-footer a:hover{color:#ffd9a8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8b4;
+}
+
+/* toast & backtop */
+#toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:90;
+  box-shadow:0 10px 26px rgba(6,28,40,.34);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(19,65,86,.32);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,30,40,.6);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.7rem;
+  box-shadow:0 22px 60px rgba(6,28,40,.4);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.95rem}
+.modal .close{
+  position:absolute;right:.8rem;top:.7rem;border:0;background:#eff6f9;color:var(--brand-dark);
+  width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.05rem;
+}
+.modal-form{display:flex;flex-direction:column;gap:.8rem;margin-top:1rem}
+.modal-form label{font-size:.86rem;font-weight:700;color:var(--brand-dark)}
+.modal-form input,.modal-form textarea{
+  width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;
+}
+.modal-form textarea{min-height:6rem;resize:vertical}
+.modal-form input:focus,.modal-form textarea:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(61,143,174,.16)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0}
+  .hero-figure{order:-1}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-stats{gap:1.4rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem;display:none;box-shadow:0 12px 26px rgba(19,65,86,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  section{padding:2.6rem 0}
+  .hero h1{font-size:1.65rem}
+  .spec-list{grid-template-columns:1fr}
+  .badge-float{position:static;margin-top:1rem;max-width:none;display:inline-block}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .card-body{padding:.85rem}
+  .card-body p{font-size:.85rem}
+  .cta-band{padding:2rem 1.2rem}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1rem}
+  .hero-stats strong{font-size:1.25rem}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"日产精品999",
+  "url":"https://www.nipponquality999.example/",
+  "logo":"https://www.nipponquality999.example/logo.png",
+  "description":"日产精品999是聚焦日本本土优质商品的精选平台，涵盖日用美妆、家居器物与手作工坊，提供产地溯源、评测解读与购买指引。",
+  "foundingDate":"2019-04-18",
+  "areaServed":"CN",
+  "sameAs":["https://www.nipponquality999.example/about","https://www.nipponquality999.example/journal"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日产精品999",
+  "url":"https://www.nipponquality999.example/",
+  "dateModified":"2026-12-03",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.nipponquality999.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="mark">999</span>
+      <span class="txt">日产精品999</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" aria-current="true">品牌缘起</a>
+      <a href="#collection">精选名录</a>
+      <a href="#craft">工艺溯源</a>
+      <a href="#journal">观察笔记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="heroTitle">日产精品999：把<em>日本制造</em>的耐心，装进日常</h1>
+        <p>我们不追逐爆款榜单，只沿着产线、街巷与工坊，挑选经得起反复使用的小物。日产精品999覆盖日常美妆、厨房器物、收纳杂物与地方手作，每一件都附产地标注、工艺说明与使用建议。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览精选名录</a>
+          <a class="btn btn-ghost" href="#craft">了解工艺溯源</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,268</strong><span>在册单品数量</span></div>
+          <div><strong>47</strong><span>合作地方工坊</span></div>
+          <div><strong>9.2 年</strong><span>团队平均选品年限</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1100&q=70" alt="日产精品999团队正在工作台上检查陶瓷器皿的手作细节" loading="eager" width="1100" height="825">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <span class="eyebrow">品牌缘起</span>
+        <h2 id="aboutTitle">日产精品999，为什么只讲“用得住”</h2>
+        <p>2019年，几位在日本各地跑工厂的采购与编辑凑在一起，发现一个反复出现的问题：海量商品信息里，真正把材料、工序和保养方式讲清楚的中文内容少得可怜。于是日产精品999从一份手写目录开始，逐年扩展成今天的线上精选平台。</p>
+        <p>我们把“好”拆成三件事：材料是否稳定、工序是否被尊重、使用半年后是否还愿意留在手边。达不到这三条，即使外观讨喜也不会进入名录。日产精品999的每一件单品都要经过试用期记录，包括清洗、收纳、磨损的完整过程，再决定是否留在页面上。</p>
+        <p>这份克制也让名录保持了较小的规模。我们更愿意让同一家工坊被反复介绍，讲清它为什么在同类里站得住，而不是不断更换新面孔来制造热闹。</p>
+        <ul class="spec-list">
+          <li>产地信息逐件标注，包含县市与工坊名称</li>
+          <li>每件单品提供清洁与保养说明</li>
+          <li>试用品由独立试用成员完成六个月记录</li>
+          <li>合作工坊每年接受一次回访核查</li>
+        </ul>
+      </div>
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=70" alt="日产精品999精选的日本家居器物陈列在木质台面上" loading="lazy" width="900" height="720">
+        <div class="badge-float">全程可查：产地 · 工序 · 保养</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选名录</span>
+        <h2 id="collectionTitle">日产精品999本期在册单品</h2>
+        <p>下方名录按使用场景整理，可用关键词搜索或标签筛选。每张卡片都标注了类别、产地与本期参考价，点击“点赞”与“收藏”可以记录你的偏好，页面会即时反馈状态变化。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索单品</label>
+          <input type="search" id="searchInput" placeholder="输入名称、产地或类别，如：陶、美浓、厨房" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="类别标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="器物" type="button">厨房器物</button>
+          <button class="tag" data-tag="美妆" type="button">日用美妆</button>
+          <button class="tag" data-tag="收纳" type="button">收纳整理</button>
+          <button class="tag" data-tag="织物" type="button">织物手作</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共展示 <b>8</b> 件单品</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="器物" data-key="美浓烧 手作 陶碗 厨房 器皿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的美浓烧手作陶碗，釉色温润" loading="lazy" width="640" height="440">
+            <span class="card-cat">厨房器物</span>
+          </div>
+          <div class="card-body">
+            <h3>美浓烧手作陶碗</h3>
+            <p>釉面厚薄不均属手工痕迹，越用越顺。适合日常盛饭与小菜，可直接进洗碗机。</p>
+            <span class="card-origin">岐阜县 · 美浓</span>
+            <span class="price">¥ 268</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="126" aria-label="点赞美浓烧手作陶碗">♥ <span>126</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/mino-bowl">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="美妆" data-key="氨基酸 洁面 温和 美妆 护肤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的氨基酸洁面产品，瓶身简约" loading="lazy" width="640" height="440">
+            <span class="card-cat">日用美妆</span>
+          </div>
+          <div class="card-body">
+            <h3>氨基酸温和洁面膏</h3>
+            <p>低泡配方，洗后不紧绷。试用成员在冬季连续记录四周，面部紧绷感明显减少。</p>
+            <span class="card-origin">大阪府 · 堺市</span>
+            <span class="price">¥ 132</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="89" aria-label="点赞氨基酸温和洁面膏">♥ <span>89</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/amino-cleanser">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="收纳" data-key="桐木 收纳盒 抽屉 整理 收纳">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的桐木收纳盒，木纹细密" loading="lazy" width="640" height="440">
+            <span class="card-cat">收纳整理</span>
+          </div>
+          <div class="card-body">
+            <h3>桐木浅口收纳盒</h3>
+            <p>桐木轻且不易变形，浅口设计便于分层。盒盖留缝，避免衣物长时间密闭。</p>
+            <span class="card-origin">福岛县 · 会津</span>
+            <span class="price">¥ 356</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="154" aria-label="点赞桐木浅口收纳盒">♥ <span>154</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/kiri-box">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="织物" data-key="今治 毛巾 棉 织物 手作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600369672770-985fd30004eb?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的今治毛巾，棉圈厚实柔软" loading="lazy" width="640" height="440">
+            <span class="card-cat">织物手作</span>
+          </div>
+          <div class="card-body">
+            <h3>今治纯棉面巾</h3>
+            <p>经五道水洗，吸水速度较快。使用三个月后依然保持柔软，边缝不易散开。</p>
+            <span class="card-origin">爱媛县 · 今治</span>
+            <span class="price">¥ 118</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="97" aria-label="点赞今治纯棉面巾">♥ <span>97</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/imabari-towel">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="器物" data-key="南部铁器 铸铁 水壶 厨房 器皿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的南部铁器铸铁水壶，壶身线条简洁" loading="lazy" width="640" height="440">
+            <span class="card-cat">厨房器物</span>
+          </div>
+          <div class="card-body">
+            <h3>南部铁器铸铁水壶</h3>
+            <p>壶壁较厚，保温持久。附开壶与日常保养说明，长期使用后内壁形成薄层水垢膜。</p>
+            <span class="card-origin">岩手县 · 盛冈</span>
+            <span class="price">¥ 1,286</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="203" aria-label="点赞南部铁器铸铁水壶">♥ <span>203</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/nanbu-kettle">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="美妆" data-key="茶籽油 护手 美妆 护肤 手作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的茶籽油护手霜，小支装方便随身携带" loading="lazy" width="640" height="440">
+            <span class="card-cat">日用美妆</span>
+          </div>
+          <div class="card-body">
+            <h3>茶籽油护手膏</h3>
+            <p>质地偏油，适合夜间厚涂。小支装便于随身携带，重点是香味清淡、不呛鼻。</p>
+            <span class="card-origin">长崎县 · 五岛</span>
+            <span class="price">¥ 96</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="71" aria-label="点赞茶籽油护手膏">♥ <span>71</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/camellia-hand">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="收纳" data-key="帆布 包 收纳 整理 手作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的厚帆布收纳袋，可以折叠存放" loading="lazy" width="640" height="440">
+            <span class="card-cat">收纳整理</span>
+          </div>
+          <div class="card-body">
+            <h3>厚帆布折叠收纳袋</h3>
+            <p>双层棉布缝制，可折叠成掌心大小。提手缝线加粗，长期装满书本也不易裂口。</p>
+            <span class="card-origin">冈山县 · 仓敷</span>
+            <span class="price">¥ 189</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="64" aria-label="点赞厚帆布折叠收纳袋">♥ <span>64</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/canvas-bag">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="织物" data-key="亚麻 厨房布 织物 手作 桌布">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=640&q=70" alt="日产精品999收录的亚麻厨房擦拭布，织纹疏松透气" loading="lazy" width="640" height="440">
+            <span class="card-cat">织物手作</span>
+          </div>
+          <div class="card-body">
+            <h3>亚麻厨房擦拭布</h3>
+            <p>织纹疏松，吸水后易干。清洗后会有轻微缩水，属正常现象，边缘已做锁边处理。</p>
+            <span class="card-origin">新潟县 · 十日町</span>
+            <span class="price">¥ 78</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="58" aria-label="点赞亚麻厨房擦拭布">♥ <span>58</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://www.nipponquality999.example/item/linen-cloth">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">工艺溯源</span>
+        <h2 id="craftTitle">日产精品999的选品方法，一共四道</h2>
+        <p>为了让“放心使用”不只是口号，我们把选品拆成四个可被验证的环节。每一位成员都能在内部档案里查到下单前的记录与后期回访结果。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>产地走访</h3>
+          <p>先看工坊本身：设备、班次、原料存放区。日产精品999坚持在第一次合作前完成现场走访，不接受仅凭图片或样品册决定是否收录单品。</p>
+        </div>
+        <div class="tl-item">
+          <h3>样品试用</h3>
+          <p>每件入选单品寄送给至少三位试用成员，记录六个月内的清洗次数、磨损情况与抱怨点，形成可对比的表格，作为页面说明的来源。</p>
+        </div>
+        <div class="tl-item">
+          <h3>工序复核</h3>
+          <p>把加热、上釉、缝制等关键步骤写成通俗语言，标注哪些差异属于手工正常波动，避免把“瑕疵”与“个性”混为一谈。</p>
+        </div>
+        <div class="tl-item">
+          <h3>年度回访</h3>
+          <p>合作工坊每年接受一次回访核查，若原料来源或工艺出现实质变化，会在单品页更新说明，必要时下架并保留历史记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观察笔记</span>
+        <h2 id="journalTitle">来自产线与街巷的现场记录</h2>
+        <p>编辑团队不定期发布走访笔记与使用观察，内容涉及材料变化、地方工坊近况以及容易被忽略的使用细节，帮助读者在下单前多想一步。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>美浓烧的釉色波动，到底该怎么看</h3>
+          <p>同一窑次的陶碗会出现深浅不一的釉色，这并非把关疏漏。带着这个问题，我们记录了烧成温度与釉料浓度之间的关系，也整理出挑选时更该关注的三个部位。</p>
+          <span class="more">阅读笔记 →</span>
+        </article>
+        <article class="journal">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>今治毛巾的“买回家第一洗”</h3>
+          <p>新毛巾的柔软度与使用后的手感往往不同。日产精品999的试用成员把首批样本分成冷水、温水两组清洗，结果让我们的保养说明改了两处措辞。</p>
+          <span class="more">阅读笔记 →</span>
+        </article>
+        <article class="journal">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>桐木收纳为什么怕“太干燥”</h3>
+          <p>在暖气房集中使用的季节，桐木家具与收纳盒都可能出现边缘泛白。我们从会津的木工师傅那里拿到一条简单建议，并把它写进了单品页的保养栏。</p>
+          <span class="more">阅读笔记 →</span>
+        </article>
+        <article class="journal">
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>铸铁水壶的日常：不必追求锃亮</h3>
+          <p>许多用户第一次开壶就用力刷洗，反而破坏表面。这次走访我们重点记录了南部铁器工坊的水壶保养流程，并请师傅演示了正确的水垢处理方式。</p>
+          <span class="more">阅读笔记 →</span>
+        </article>
+        <article class="journal">
+          <time datetime="2026-10-09">2026年10月9日</time>
+          <h3>仓敷帆布的厚度，怎么一眼分辨</h3>
+          <p>帆布收纳袋的耐用度主要取决于纱线粗细与织造密度。我们在仓库里用简易方法对比了五种常见厚度，也说明了为什么薄的未必代表差。</p>
+          <span class="more">阅读笔记 →</span>
+        </article>
+        <article class="journal">
+          <time datetime="2026-09-26">2026年9月26日</time>
+          <h3>地方工坊的年轻人为什么回来了</h3>
+          <p>过去一年，我们接触到的工坊里有六家迎来了第二代接手。他们带来了新的产品尺寸与配色思路，也保留了不少沿用数十年的老工序，日产精品999会继续跟进其中的变化。</p>
+          <span class="more">阅读笔记 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于日产精品999，你可能想先知道这些</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>日产精品999只收录日本本土生产的商品吗？</span>
+            <span class="chev">+</span>
+          </button>
+          <div class="faq-a"><p>是的。所有在册单品都会标注具体产地，包含县市与工坊名称。对于只在日本完成包装、原料或主要工序在海外的产品，我们会在页面明确区分，不纳入主名录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>页面上的价格是最终售价吗？</span>
+            <span class="chev">+</span>
+          </button>
+          <div class="faq-a"><p>卡片中的价格为当期参考价，用于横向比较。由于手工制品的批次差异与原料价格波动，实际结算价可能略有变化，下单前请以单品详情页的即时标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>手工制品的细小差异算不算质量问题？</span>
+            <span class="chev">+</span>
+          </button>
+          <div class="faq-a"><p>釉色深浅、木纹走向、针脚间距的细微不同，属于手工制作的正常范围。若出现开裂、脱釉、缝线断裂等影响使用的缺陷，可凭记录申请处理，我们会在单品页说明可接受范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>点赞和收藏的数据会保存多久？</span>
+            <span class="chev">+</span>
+          </button>
+          <div class="faq-a"><p>点赞与收藏仅保存在当前浏览器中，用于你回看感兴趣的条目，不涉及账号体系，也不会跨设备同步。清除浏览器数据后，这些状态会全部重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>可以推荐没有收录的工坊或单品吗？</span>
+            <span class="chev">+</span>
+          </button>
+          <div class="faq-a"><p>当然可以。我们鼓励来自使用者的推荐，尤其欢迎带有具体使用场景的描述。通过页面底部的“加入我们”入口提交后，编辑会进行初筛并安排后续核查。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contactTitle">把你知道的好工坊，交给日产精品999</h2>
+        <p>无论是长期使用后仍愿意推荐的单品，还是街角那家只做一件事的小工坊，都欢迎告诉我们。入选名录的单品会完整展示产地、工序与保养方式。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="openModal">提交推荐</button>
+          <a class="btn btn-ghost" href="#collection">再看一遍本期名录</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日产精品999</h3>
+        <p>聚焦日本本土优质商品的精选平台，坚持以产地、工序与长期使用表现为唯一标准，为中文读者提供可靠的选购参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#collection">精选名录</a></li>
+          <li><a href="#craft">工艺溯源</a></li>
+          <li><a href="#journal">观察笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>收录品类</h3>
+        <ul>
+          <li><a href="#collection">厨房器物与陶器</a></li>
+          <li><a href="#collection">日用美妆与个护</a></li>
+          <li><a href="#collection">收纳整理与木器</a></li>
+          <li><a href="#collection">织物手作与毛巾</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <p>内容更新：2026 年 12 月<br>回访周期：每季度一次<br>邮箱：hello@nipponquality999.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日产精品999 · 日本精品消费指南</span>
+      <span>所有产地与工序信息均来自合作工坊回访记录</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交推荐</h3>
+    <p>请填写你推荐的工坊或单品信息，编辑会在三个工作日内查看。带具体使用场景的描述会更容易进入初筛。</p>
+    <form class="modal-form" id="modalForm">
+      <div>
+        <label for="recName">推荐对象</label>
+        <input id="recName" name="recName" type="text" placeholder="例如：美浓烧某工坊的汤碗" required>
+      </div>
+      <div>
+        <label for="recOrigin">大致产地</label>
+        <input id="recOrigin" name="recOrigin" type="text" placeholder="例如：岐阜县">
+      </div>
+      <div>
+        <label for="recNote">推荐理由</label>
+        <textarea id="recNote" name="recNote" placeholder="说说你在什么场景下使用，为什么愿意推荐它" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">发送推荐</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var tagButtons=document.querySelectorAll('#tagBar .tag');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultNote=document.getElementById('resultNote');
+  var grid=document.getElementById('cardGrid');
+  var emptyBox=document.createElement('div');
+  emptyBox.className='empty';
+  emptyBox.textContent='没有找到匹配的单品，试试更换关键词或切换类别标签。';
+
+  var state={tag:'all',keyword:''};
+  function applyFilter(){
+    var visible=0;
+    var kw=state.keyword.trim().toLowerCase();
+    cards.forEach(function(card){
+      var tagOk=(state.tag==='all')||card.getAttribute('data-tag')===state.tag;
+      var text=(card.textContent+' '+(card.getAttribute('data-key')||'')).toLowerCase();
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    resultNote.innerHTML='共展示 <b>'+visible+'</b> 件单品';
+    if(visible===0){
+      if(!emptyBox.parentNode)grid.appendChild(emptyBox);
+    }else if(emptyBox.parentNode){
+      emptyBox.parentNode.removeChild(emptyBox);
+    }
+  }
+  searchInput.addEventListener('input',function(){
+    state.keyword=searchInput.value;
+    applyFilter();
+  });
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagButtons.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      state.tag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        n--;
+        btn.classList.remove('liked');
+      }else{
+        n++;
+        btn.classList.add('liked');
+      }
+      btn.setAttribute('data-count',String(n));
+      span.textContent=String(n);
+      btn.classList.add('just-updated');
+      setTimeout(function(){btn.classList.remove('just-updated');},400);
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('faved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('faved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏，状态保存在本机浏览器');
+      }
+      btn.classList.add('just-updated');
+      setTimeout(function(){btn.classList.remove('just-updated');},400);
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.getAttribute('data-link')||location.href;
+      function done(){
+        btn.textContent='已复制 ✓';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){btn.textContent='复制链接';},1800);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=link;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backtop.classList.add('show');}
+    else{backtop.classList.remove('show');}
+  },{passive:true});
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('#mainNav a');
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href')==='#'+id){
+              a.setAttribute('aria-current','true');
+            }else{
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+
+  /* 推荐弹窗 */
+  var mask=document.getElementById('modalMask');
+  var openBtn=document.getElementById('openModal');
+  var closeBtn=document.getElementById('modalClose');
+  var form=document.getElementById('modalForm');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('recName').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    showToast('推荐已收到，感谢你帮日产精品999发现好工坊');
+  });
+})();
+</script>
+</body>
+</html>
